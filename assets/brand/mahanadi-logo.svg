@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mahanadi Construction and Builders Monogram">
+  <!-- Minimalist architectural monogram slot: replace this file with the original company logo file -->
+  <defs>
+    <linearGradient id="champagne" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2C88D"/>
+      <stop offset="50%" stop-color="#C8A96A"/>
+      <stop offset="100%" stop-color="#9E7E43"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="2" fill="#0E0E10" stroke="url(#champagne)" stroke-width="1.5"/>
+  <path d="M15 48V20L32 11L49 20V48" fill="none" stroke="url(#champagne)" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M22 48V28L32 37L42 28V48" fill="none" stroke="#F7F5F0" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="12" y1="48" x2="52" y2="48" stroke="url(#champagne)" stroke-width="1.5"/>
+</svg>
